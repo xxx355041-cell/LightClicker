@@ -34,7 +34,7 @@ jobs:
 
       - name: Build APK
         run: |
-          cd source/LightClicker-Android
+          cd source
           gradle assembleDebug
 
       - name: Upload APK
